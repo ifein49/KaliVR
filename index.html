@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Kali VR Experience</title>
+  <script src="https://aframe.io/releases/1.6.0/aframe.min.js"></script>
+</head>
+
+<body>
+<a-scene>
+
+  <!-- Night sky -->
+  <a-sky color="#05030a"></a-sky>
+
+  <!-- Lighting -->
+  <a-light type="ambient"
+    color="#887799"
+    intensity="0.6">
+  </a-light>
+
+  <a-light type="point"
+    position="0 4 2"
+    color="#ff6600"
+    intensity="1.4">
+  </a-light>
+
+  <a-light type="point"
+    position="0 5 -6"
+    color="#8844ff"
+    intensity="1">
+  </a-light>
+
+  <!-- Temple floor -->
+  <a-cylinder
+    position="0 -0.3 0"
+    radius="14"
+    height="0.5"
+    color="#2a2433">
+  </a-cylinder>
+
+  <!-- Central altar -->
+  <a-cylinder
+    position="0 0.2 -6"
+    radius="2.2"
+    height="0.5"
+    color="#3a2f2f">
+  </a-cylinder>
+
+  <!-- Temple pillars -->
+  <a-cylinder
+    position="-4 2 -8"
+    radius="0.35"
+    height="4"
+    color="#8b6b2e">
+  </a-cylinder>
+
+  <a-cylinder
+    position="4 2 -8"
+    radius="0.35"
+    height="4"
+    color="#8b6b2e">
+  </a-cylinder>
+
+  <a-cylinder
+    position="-7 2 -6"
+    radius="0.35"
+    height="4"
+    color="#8b6b2e">
+  </a-cylinder>
+
+  <a-cylinder
+    position="7 2 -6"
+    radius="0.35"
+    height="4"
+    color="#8b6b2e">
+  </a-cylinder>
+
+  <!-- Golden halo -->
+  <a-torus
+    position="0 3 -8"
+    radius="2.2"
+    radius-tubular="0.05"
+    material="color: #c9972b;
+    emissive: #886600">
+  </a-torus>
+
+  <!-- Left fire bowl -->
+  <a-cylinder
+    position="-2 0.5 -4.5"
+    radius="0.35"
+    height="0.25"
+    color="#444444">
+  </a-cylinder>
+
+  <a-sphere
+    position="-2 0.9 -4.5"
+    radius="0.22"
+    material="color: #ff7a00;
+    emissive: #ff5500"
+    animation="property: scale;
+    to: 0.8 1.7 0.8;
+    dir: alternate;
+    loop: true;
+    dur: 500">
+  </a-sphere>
+
+  <!-- Right fire bowl -->
+  <a-cylinder
+    position="2 0.5 -4.5"
+    radius="0.35"
+    height="0.25"
+    color="#444444">
+  </a-cylinder>
+
+  <a-sphere
+    position="2 0.9 -4.5"
+    radius="0.22"
+    material="color: #ff7a00;
+    emissive: #ff5500"
+    animation="property: scale;
+    to: 0.8 1.7 0.8;
+    dir: alternate;
+    loop: true;
+    dur: 650">
+  </a-sphere>
+
+  <!-- Floating divine energy -->
+  <a-sphere
+    position="0 2.5 -6"
+    radius="0.5"
+    material="color: #7a2cff;
+    emissive: #5511aa"
+    animation="property: position;
+    to: 0 3.2 -6;
+    dir: alternate;
+    loop: true;
+    dur: 2500">
+  </a-sphere>
+
+  <!-- Mountain silhouettes -->
+  <a-cone
+    position="-16 0 -25"
+    radius-bottom="10"
+    height="17"
+    color="#131020">
+  </a-cone>
+
+  <a-cone
+    position="16 0 -25"
+    radius-bottom="12"
+    height="20"
+    color="#131020">
+  </a-cone>
+
+  <a-cone
+    position="0 0 -35"
+    radius-bottom="15"
+    height="22"
+    color="#191425">
+  </a-cone>
+
+  <!-- Moon -->
+  <a-sphere
+    position="10 16 -35"
+    radius="2"
+    material="shader: flat;
+    color: #ded9ff">
+  </a-sphere>
+
+  <!-- Your viewing position -->
+  <a-camera position="0 1.6 2">
+  </a-camera>
+
+</a-scene>
+</body>
+</html>
